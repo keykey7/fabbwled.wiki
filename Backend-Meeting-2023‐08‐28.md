@@ -1,6 +1,6 @@
 # Meetings
 
-Bereits vorhanden
+## Bereits vorhanden
 
 - choice
 - ifs
@@ -22,3 +22,9 @@ Bereits vorhanden
 ## Extra
 
 Keine Database.
+
+## Todos
+
+Jeder erstellt einen Issue für die eigenen Sections. Entweder einen Issue für alle oder so ein paar unterteilt.
+
+Jeder mit einem zugewiesenen Feature erstellt einen Issue für das Feature und fängt dann an, daran zu arbeiten. Wer kein Feature zugewiesen hat, fängt an, die eigenen Sections zu implementieren. Wenn man dabei auf fehlende Features stösst, einen Issue für das Feature erstellen und den sich gleich selbst zuweisen (oder einer anderen Person geben).
