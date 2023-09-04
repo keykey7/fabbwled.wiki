@@ -4,6 +4,8 @@ The section definition files are written in YAML. The structure is not decided y
 
 ### YAML format
 
+Example:
+
 ```yaml
 - number: 15
   content:
@@ -23,17 +25,17 @@ The section definition files are written in YAML. The structure is not decided y
               - turnTo: 266
 ```
 
-## Package name for sections
+There's a [schema](https://github.com/keykey7/fabbwled/blob/main/fabbwled-backend/section-schema.json) for it.
 
-Each person creates their own package called `s{FIRST SECTION}_{LAST SECTION}`. Then there are `Section{SECTION}.java` classes inside. All numbers are padded with zeroes to three digits.
+You can set up the schema in IntelliJ to get autocomplete for the properties.
 
-```
-book
- |- book1
-       |- s001_036
-                |- Section001.java
-                |- Section002.java
-       |- s037_072
-                |- Section037.java
-                |- Section038.java
-```
+1) Open your YAML file
+2) In the bottom right, click on "No JSON schema"
+![image](https://github.com/keykey7/fabbwled/assets/48135649/9de1eec1-adf8-499b-a2d1-2e010c84dd3d)
+3) Click on "New Schema Mapping" 
+![image](https://github.com/keykey7/fabbwled/assets/48135649/0e37b770-792c-407b-8496-9904245d495d)
+4) Edit the "New Schema" to have the name "Section" and the URL `https://github.com/keykey7/fabbwled/blob/main/fabbwled-backend/section-schema.json`.
+5) Selection "JSON Schema version 7" 
+![image](https://github.com/keykey7/fabbwled/assets/48135649/b5c1920b-acbc-4402-8efb-b96ba1350b9c)
+6) Click OK
+7) Now, you can always select "Section" as the JSON Schema in the dialog after step 2.
