@@ -1,6 +1,9 @@
 ## Section Definition Files
 
-The section definition files are written in YAML. The structure is not decided yet.
+The YAML is written in resources.
+
+![image](https://github.com/keykey7/fabbwled/assets/48135649/0f603cb0-cb76-42b1-b3a5-279eb2f1005b)
+
 
 ### YAML format
 
