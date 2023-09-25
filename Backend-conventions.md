@@ -7,6 +7,43 @@ The YAML is written in resources.
 
 ### YAML format
 
+Note: all of this can be expanded in the future if you need something.
+
+#### File
+
+A YAML file is a list of sections with the following properties:
+
+| name    | description                       | type     |
+|---------|-----------------------------------|----------|
+| number  | the number of the section         | number   |
+| content | all of the actions in the section | Action[] |
+
+#### Action
+An action can be one of many actions
+
+##### Text Action
+
+A text action has a single property, `text`. It contains the text as a string. Note: [use multiline strings](https://yaml-multiline.info/).
+
+##### TurnTo Action
+
+The `turnTo` action is a _terminating action_, no other actions should be after it in a branch. It takes a number and goes to that section.
+
+##### If Action
+
+The `if` action takes a `Condition` after the `if`. It also has the `then` property, which takes a list of actions. Optionally, it has the `else` property which in turn contains a list of actions that are executed if the condition is false.
+
+##### Choice Action
+
+The `choice` action gives the user a simple choice.
+Below the choice, we have a list of choices. Each choice has a `text` with the text of the choice and a `then`, which is the list of actions executed if the choice is selected.
+
+#### Conditionals
+
+Some actions like `if` take a conditional. For now, are the following conditionals. There are the following conditionals.
+
+`hasTitle: STRING`, `hasKeyword: STRING`, `needsAtLeastShards: NUMBER`. These cannot be combined.
+
 Example:
 
 ```yaml
