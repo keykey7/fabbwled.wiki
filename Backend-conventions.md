@@ -25,18 +25,52 @@ An action can be one of many actions
 
 A text action has a single property, `text`. It contains the text as a string. Note: [use multiline strings](https://yaml-multiline.info/).
 
+```yaml
+- text: Three drunken army officers...
+```
+
 ##### TurnTo Action
 
 The `turnTo` action is a _terminating action_, no other actions should be after it in a branch. It takes a number and goes to that section.
+
+```yaml
+- turnTo: 456
+```
 
 ##### If Action
 
 The `if` action takes a `Condition` after the `if`. It also has the `then` property, which takes a list of actions. Optionally, it has the `else` property which in turn contains a list of actions that are executed if the condition is false.
 
+```yaml
+- if:
+    hasKeyword: test
+  then:
+    - text: has test keyword
+  else:
+    - text: does not have test keyword
+```
+
+```yaml
+- if:
+    hasKeyword: bonus
+  then:
+    - text: you get a bonus!
+```
+
 ##### Choice Action
 
 The `choice` action gives the user a simple choice.
 Below the choice, we have a list of choices. Each choice has a `text` with the text of the choice and a `then`, which is the list of actions executed if the choice is selected.
+
+```yaml
+- choice:
+    - text: Step out of the way
+      then:
+        - turnTo: 44
+    - text: Return the insult
+      then:
+        - turnTo: 266
+```
 
 #### Conditionals
 
