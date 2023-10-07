@@ -37,6 +37,27 @@ The `turnTo` action is a _terminating action_, no other actions should be after 
 - turnTo: 456
 ```
 
+##### AcquireKeyword Action
+The `acquireKeyword` action is a action which defines which item is acquired in a section. It takes a string and adds this keyword to the player.
+
+```yaml
+- acquireKeyword: Acid
+```
+
+##### CheckTickBox Action
+The `checkTickBox` action is a action which increments the check count of the current section tickbox. It takes a boolean and then adds one to the checkBox on the player.
+
+```yaml
+- checkTickBox: true
+```
+
+##### AcquirePossession Action
+The `acquirePossession` action is a action which adds the provided string possession to the player.
+
+```yaml
+- acquirePossession: sword
+```
+
 ##### If Action
 
 The `if` action takes a `Condition` after the `if`. It also has the `then` property, which takes a list of actions. Optionally, it has the `else` property which in turn contains a list of actions that are executed if the condition is false.
@@ -76,7 +97,7 @@ Below the choice, we have a list of choices. Each choice has a `text` with the t
 
 Some actions like `if` take a conditional. For now, are the following conditionals. There are the following conditionals.
 
-`hasTitle: STRING`, `hasKeyword: STRING`, `needsAtLeastShards: NUMBER`. These cannot be combined.
+`hasTitle: STRING`, `hasKeyword: STRING`, `needsAtLeastShards: NUMBER,`, `isTickBoxDone: BOOLEAN`, `hasPossession: STRING` . These cannot be combined.
 
 Example:
 
