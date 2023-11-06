@@ -54,3 +54,17 @@ Simple nodes contain `text` to display and a `style`. The style makes it so that
 ### CLICKABLE
 
 Clickable nodes can be clicked, they are basically like anchor tags: `<a></a>`. They can contain arbitrary more nested nodes in `child`. The integer `clickId` describes which integer should be sent to the backend when the user clicks on the value.
+
+### CONTAINER
+
+A container is like a `SIMPLE`, but instead of just having text it has `children`. It also has a `style` which behaves like in `SIMPLE`.
+
+## In short
+
+`SIMPLE` is a `<p>`
+
+`CLICKABLE` is a `<a>`
+
+`CONTAINER` is a `<div>`
+
+You probably don't want to render them to exactly these tags, but think of them like this. Render them as what looks best.
