@@ -97,7 +97,7 @@ Below the choice, we have a list of choices. Each choice has a `text` with the t
 
 Some actions like `if` take a conditional. For now, are the following conditionals. There are the following conditionals.
 
-`hasTitle: STRING`, `hasKeyword: STRING`, `needsAtLeastShards: NUMBER,`, `isTickBoxDone: BOOLEAN`, `hasPossession: STRING` . These cannot be combined.
+`hasTitle: STRING`, `hasKeyword: STRING`, `needsAtLeastShards: NUMBER,`, `isTickBoxDone: BOOLEAN`, `hasPossession: STRING`, `needsAtLeastShards: NUMBER`. These cannot be combined.
 
 Example:
 
