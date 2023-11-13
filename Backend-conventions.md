@@ -93,6 +93,13 @@ Below the choice, we have a list of choices. Each choice has a `text` with the t
         - turnTo: 266
 ```
 
+##### spendShards Action
+
+the `spendShards` action is for spending shards. Make sure you have enough shards by doing this in a `if` with `needsAtLeastShards`
+```yaml
+- spendShards 10
+```
+
 #### Conditionals
 
 Some actions like `if` take a conditional. For now, are the following conditionals. There are the following conditionals.
