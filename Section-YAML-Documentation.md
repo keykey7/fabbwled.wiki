@@ -7,6 +7,16 @@ The YAML is written in resources.
 
 ### YAML format
 
+### Summary
+
+The following actions are implemented:
+
+`text`, `turnTo`, `acquireKeyword`, `checkTickBox`, `acquirePossession`, `if`, `choice`
+
+The following conditions are implemented:
+
+`hasTitle`, `hasKeyword`, `needsAtLeastShards`, `isTickBoxDone`, `hasPosession`
+
 Note: all of this can be expanded in the future if you need something.
 
 #### File
