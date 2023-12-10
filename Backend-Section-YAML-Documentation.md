@@ -11,11 +11,11 @@ The YAML is written in resources.
 
 The following actions are implemented:
 
-`text`, `turnTo`, `acquireKeyword`, `checkTickBox`, `acquirePossession`, `if`, `choice`
+`text`, `turnTo`, `acquireKeyword`, `checkTickBox`, `acquirePossession`, `if`, `choice`, `useResurrectionDeal`
 
 The following conditions are implemented:
 
-`hasTitle`, `hasKeyword`, `needsAtLeastShards`, `isTickBoxDone`, `hasPosession`
+`hasTitle`, `hasKeyword`, `needsAtLeastShards`, `isTickBoxDone`, `hasPosession`, `isResurrectionPossible`
 
 Note: all of this can be expanded in the future if you need something.
 
@@ -67,6 +67,12 @@ The `acquirePossession` action is a action which adds the provided string posses
 ```yaml
 - acquirePossession: sword
 ```
+##### UseResurrectionDeal Action
+The `useResurrectionDeal` action is a action which uses the resurrection deal stored in the player.
+
+```yaml
+- useResurrectionDeal: true
+```
 
 ##### If Action
 
@@ -114,7 +120,7 @@ the `spendShards` action is for spending shards. Make sure you have enough shard
 
 Some actions like `if` take a conditional. For now, are the following conditionals. There are the following conditionals.
 
-`hasTitle: STRING`, `hasKeyword: STRING`, `needsAtLeastShards: NUMBER,`, `isTickBoxDone: BOOLEAN`, `hasPossession: STRING`, `needsAtLeastShards: NUMBER`. These cannot be combined.
+`hasTitle: STRING`, `hasKeyword: STRING`, `needsAtLeastShards: NUMBER,`, `isTickBoxDone: BOOLEAN`, `hasPossession: STRING`, `needsAtLeastShards: NUMBER`, `isResurrectionPossible: BOOLEAN`. These cannot be combined.
 
 Example:
 
