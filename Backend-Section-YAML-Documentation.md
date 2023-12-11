@@ -11,7 +11,7 @@ The YAML is written in resources.
 
 The following actions are implemented:
 
-`text`, `turnTo`, `acquireKeyword`, `checkTickBox`, `acquirePossession`, `if`, `choice`, `useResurrectionDeal`
+`text`, `turnTo`, `acquireKeyword`, `checkTickBox`, `acquirePossession`, `if`, `choice`, `useResurrectionDeal`, `spendShards`
 
 The following conditions are implemented:
 
@@ -72,6 +72,14 @@ The `useResurrectionDeal` action is a action which uses the resurrection deal st
 
 ```yaml
 - useResurrectionDeal: true
+```
+
+##### SpendShards Action
+Use `spendShards` to spend shards. Negative numbers are allowed and will acquire shards.
+
+```yaml
+- spendShards: 100
+- spendShards: -50
 ```
 
 ##### If Action
