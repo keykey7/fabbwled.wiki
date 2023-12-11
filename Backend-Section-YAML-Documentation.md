@@ -74,14 +74,6 @@ The `useResurrectionDeal` action is a action which uses the resurrection deal st
 - useResurrectionDeal: true
 ```
 
-##### SpendShards Action
-Use `spendShards` to spend shards. Negative numbers are allowed and will acquire shards.
-
-```yaml
-- spendShards: 100
-- spendShards: -50
-```
-
 ##### If Action
 
 The `if` action takes a `Condition` after the `if`. It also has the `then` property, which takes a list of actions. Optionally, it has the `else` property which in turn contains a list of actions that are executed if the condition is false.
@@ -117,11 +109,12 @@ Below the choice, we have a list of choices. Each choice has a `text` with the t
         - turnTo: 266
 ```
 
-##### spendShards Action
+##### SpendShards Action
 
-the `spendShards` action is for spending shards. Make sure you have enough shards by doing this in a `if` with `needsAtLeastShards`
+the `spendShards` action is for spending shards. Make sure you have enough shards by doing this in a `if` with `needsAtLeastShards`. Negative numbers are allowed and will acquire shards.
 ```yaml
-- spendShards 10
+- spendShards: 10
+- spendShards: -100
 ```
 
 #### Conditionals
